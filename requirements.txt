@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+pydantic
+torch>=2.4.0
+transformers==5.2.0
+accelerate
+bitsandbytes
+unsloth==2026.3.4
+huggingface_hub
